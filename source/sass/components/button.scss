@@ -1,0 +1,75 @@
+.button {
+  display: inline-block;
+
+  padding: 9px 14px 9px 16px;
+
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 14px;
+  letter-spacing: -0.35px;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-radius: 6px;
+  border: 2px solid transparent;
+
+  transition: background-color 0.3s, background-image 0.3s, color 0.3s, border-color 0.3s, opacity 0.3s;
+}
+
+.button--primary {
+  background-color: $color-seal-brown;
+  color: $color-white;
+
+
+  &:hover {
+    border-color: $color-seal-brown;
+
+    background-color: $color-white;
+    color: $color-seal-brown;
+  }
+
+  &:active {
+    border-color: transparent;
+
+    background-color: rgb(202, 202, 202);
+    color: $color-seal-brown;
+  }
+
+  &:focus-visible {
+    outline: none;
+
+    border-color: $color-seal-brown;
+
+    background-color: $color-white;
+    color: $color-seal-brown;
+  }
+}
+
+.button--secondary {
+  background-color: transparent;
+  color: $color-white;
+
+  border-color: $color-white;
+
+  &:hover {
+    border-color: transparent;
+
+    background-color: #ff3973;
+  }
+
+  &:active {
+    border-color: transparent;
+
+    background-color: #ff3973;
+
+    opacity: 0.7;
+  }
+
+  &:focus-visible {
+    outline: none;
+
+    border-color: transparent;
+
+    background-color: #ff3973;
+  }
+}

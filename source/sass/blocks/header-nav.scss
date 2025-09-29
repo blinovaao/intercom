@@ -1,0 +1,110 @@
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.header-nav__wrapper {
+  display: flex;
+  align-items: center;
+
+  padding: 6px;
+
+  background-color: $color-white;
+
+  border-radius: 8px;
+
+  &--info {
+    gap: 10px;
+  }
+
+  &--user {
+    gap: 17px;
+  }
+}
+
+.header-nav__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+
+  &:active {
+    opacity: 0.4;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-seal-brown;
+
+    opacity: 0.7;
+  }
+}
+
+.header-nav__list {
+  @include list-style;
+
+  display: flex;
+  gap: 4px;
+}
+
+.header-nav__wrapper--user .header-nav__list {
+  gap: 5px;
+}
+
+.header-nav__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-nav__link {
+  font-size: 13px;
+  line-height: 17px;
+  letter-spacing: -0.35px;
+  font-weight: 700;
+  text-decoration: 1px underline transparent;
+  text-underline-offset: 4px;
+
+  color: $color-seal-brown;
+
+  padding: 9px 8px;
+
+  transition: text-decoration-color 0.3s, opacity 0.3s;
+
+  &:hover {
+    text-decoration: 1px underline $color-seal-brown;
+  }
+
+  &:active {
+    opacity: 0.7;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-seal-brown;
+  }
+
+  &--more {
+    padding: 9px 21px 9px 8px;
+
+    background-image: url("/__spritemap#sprite-view-arrow-down");
+    background-repeat: no-repeat;
+    background-size: 8px 5px;
+    background-position: center right 5px;
+  }
+}
+
+
+.header-nav__wrapper--user .header-nav__link {
+  padding: 11px 7px;
+
+  line-height: 14px;
+}
+
+.header-nav__button {
+  width: 122px;
+}

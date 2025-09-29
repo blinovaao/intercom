@@ -1,0 +1,13 @@
+.main-header {
+  position: absolute;
+
+  width: 100%;
+  left: 0;
+  top: 24px;
+}
+
+.main-header__wrapper {
+  padding: 0 24px;
+  margin: 0 auto;
+  max-width: $desktop;
+}

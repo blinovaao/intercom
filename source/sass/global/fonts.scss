@@ -1,0 +1,6 @@
+$primary-font: "Inter", sans-serif;
+
+@include font-face("Inter", 300, normal, url("/fonts/Inter/Inter-Light.woff2") format("woff2"));
+@include font-face("Inter", 400, normal, url("/fonts/Inter/Inter-Regular.woff2") format("woff2"));
+@include font-face("Inter", 700, normal, url("/fonts/Inter/Inter-Bold.woff2") format("woff2"));
+@include font-face("Annapurna SIL", 700, normal, url("/fonts/Annapurna SIL/AnnapurnaSIL-Bold.woff2") format("woff2"));

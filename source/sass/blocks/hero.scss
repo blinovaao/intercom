@@ -1,0 +1,59 @@
+.hero {
+  color: $color-white;
+}
+
+.hero__wrapper {
+  padding: 129px 24px 632px;
+  margin: 0 auto;
+  max-width: $desktop;
+}
+
+.hero__title {
+  margin: 0 0 16px;
+
+  font-size: 85px;
+  line-height: 100%;
+  font-weight: 700;
+  letter-spacing: -4.62px;
+
+  max-width: 740px;
+}
+
+.hero__title-text:last-child {
+  display: block;
+  margin: -4px 0 0;
+}
+
+.hero__title-text--color {
+  background-image: linear-gradient(to right, #fe318d, #ff3973, #ef7976, #fd9454);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero__description {
+  margin: 0 0 22px;
+  padding: 16px 0 0;
+
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 300;
+  letter-spacing: -0.85px;
+
+  max-width: 420px;
+
+  border-top: 1px solid $color-white;
+}
+
+.hero__buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.hero__button:first-of-type {
+  width: 102px;
+}
+
+.hero__button:nth-of-type(2) {
+  width: 122px;
+}
+
