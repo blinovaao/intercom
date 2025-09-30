@@ -1,0 +1,77 @@
+.intro-slider__wrapper {
+  position: relative;
+}
+
+.intro-slider__list {
+  @include list-style;
+}
+
+.intro-slider__list--tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+
+  max-width: 720px;
+
+  margin: 0 auto 40px;
+  padding: 5px 0 3px 48px;
+
+  overflow-x: clip;
+}
+
+.intro-slider__list--tabs .intro-slider__item {
+  display: flex;
+}
+
+.intro-slider__tab {
+  background-color: transparent;
+  border: none;
+
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 700;
+  letter-spacing: 0.15px;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  padding: 0;
+
+  width: max-content;
+
+  cursor: pointer;
+
+  &--active {
+    color: $color-white;
+  }
+}
+
+.intro-slider__list--images {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin: 0 auto;
+}
+
+.intro-slider__list--images .intro-slider__item {
+  display: none;
+  justify-content: center;
+
+  width: 100%;
+
+  min-height: 648px;
+  max-height: 648px;
+
+
+  border-radius: 12px;
+
+  background-color: rgba(255, 255, 255, 0.4);
+
+  &--active {
+    display: flex;
+  }
+}
+
+.intro-slider__buttons {
+  position: absolute;
+}

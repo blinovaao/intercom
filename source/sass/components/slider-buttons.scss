@@ -1,0 +1,74 @@
+.slider-buttons {
+  top: calc(50% + 28px);
+  left: -94px;
+
+  display: flex;
+  justify-content: space-between;
+  width: 1152px;
+}
+
+.slider-buttons__button {
+  border: 1px solid rgba(23, 16, 14, 0.2);
+  border-radius: 50%;
+
+  background-color: rgba(255, 255, 255, 0.4);
+
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+
+  position: relative;
+
+  transition: border-color 0.3s, background-color 0.3s;
+
+  cursor: pointer;
+
+  &::after {
+    content: "";
+    position: absolute;
+
+    width: 19px;
+    height: 20px;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    background-color: $color-seal-brown;
+    mask-image: url("/__spritemap#sprite-arrow-left-view");
+    mask-repeat: no-repeat;
+    mask-size: 100%;
+    mask-position: center;
+
+    transition: background-color 0.3s;
+  }
+}
+
+.slider-buttons__button:hover {
+  border-color: $color-seal-brown;
+  background-color: $color-white;
+}
+
+.slider-buttons__button:active {
+  border-color: transparent;
+  background-color: $color-seal-brown;
+
+  &::after {
+    background-color: $color-white;
+  }
+}
+
+.slider-buttons__button:focus-visible {
+  outline: none;
+
+  border-color: $color-seal-brown;
+  background-color: $color-white;
+}
+
+.slider-buttons__button--next {
+  &::after {
+    transform: translate(-50%, -50%) rotate(180deg);
+  }
+}

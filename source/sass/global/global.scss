@@ -4,6 +4,11 @@
   box-sizing: border-box;
 }
 
+::selection {
+  background-color: $color-seal-brown;
+  color: $color-white;
+}
+
 body {
   margin: 0;
 
