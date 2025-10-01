@@ -1,0 +1,121 @@
+.goal {
+  background-color: $color-white;
+  color: $color-black;
+}
+
+.goal__wrapper {
+  padding: 96px 0 96px 58px;
+  margin: 0 auto;
+  max-width: 1276px;
+
+  background-image: url("../img/goal-background.png");
+  background-repeat: no-repeat;
+  background-size: 464px 939px;
+  background-position: right top 97px;
+}
+
+.goal__inner {
+  margin: 40px 0 0;
+  max-width: 580px;
+}
+
+.goal__title {
+  margin: 0 0 25px;
+
+  font-size: 43px;
+  line-height: 46px;
+  letter-spacing: -2.3px;
+  font-weight: 700;
+}
+
+.goal__text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  margin: 0 0 47px;
+}
+
+.goal__description {
+  margin: 0;
+  max-width: 522px;
+
+  font-size: 23px;
+  line-height: 28px;
+  letter-spacing: -1.4px;
+}
+
+.goal__description:first-child {
+  max-width: 475px;
+}
+
+.goal__description--color {
+  background-color: #fefaa7;
+}
+
+.goal__author {
+  margin: 0 0 17px;
+}
+
+.goal__author-signature {
+  position: relative;
+
+  margin: 0 0 12px;
+
+  user-select: none;
+
+  &::after {
+    content: "";
+    position: absolute;
+
+    background-color: $color-black;
+
+    height: 2px;
+    width: 360px;
+
+    left: 0;
+    bottom: 8px;
+  }
+}
+
+.goal__author-name,
+.goal__author-post {
+  font-size: 17px;
+  line-height: 22px;
+
+  display: block;
+}
+
+.goal__author-name {
+  margin: 0 0 1px;
+}
+
+.goal__note {
+  margin: 0;
+  max-width: 340px;
+
+  font-size: 15px;
+  line-height: 19px;
+  letter-spacing: -0.2px;
+}
+
+.goal__note-link {
+  color: inherit;
+
+  text-underline-offset: 3px;
+
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.7;
+  }
+
+  &:active {
+    opacity: 0.4;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $color-seal-brown;
+    outline-offset: 2px;
+  }
+}
